@@ -30,6 +30,9 @@
         "React",
         "Next.js",
         "SvelteKit",
+        "TanStack Query",
+        "React Hook Form",
+        "Zustand",
         "HTML",
         "CSS",
         "Tailwind CSS",
@@ -38,11 +41,22 @@
     },
     {
       "label": "Backend and data",
-      "items": ["Express", "Hono", "Bun", "REST APIs", "PostgreSQL", "SQLite", "Zod"]
+      "items": [
+        "Node.js",
+        "Express",
+        "Hono",
+        "Bun",
+        "REST APIs",
+        "OpenAPI",
+        "PostgreSQL",
+        "SQLite",
+        "Drizzle ORM",
+        "Zod"
+      ]
     },
     {
       "label": "Tools",
-      "items": ["Docker", "Git", "Testing"]
+      "items": ["Docker", "Git", "Turborepo", "Biome"]
     }
   ],
   "languages": ["Danish", "English"],
