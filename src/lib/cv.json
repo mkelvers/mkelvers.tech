@@ -9,7 +9,7 @@
     "languages": "Languages",
     "additional": "Additional information"
   },
-  "profile": "Junior web developer focused on frontend development with TypeScript, React and Next.js. I have built and run my own projects, from the database to the interface, and I am most interested in the architecture and the decisions behind it. I use AI daily and test that what I build works. I am looking for a team with experienced developers where I can learn and take on more responsibility.",
+  "profile": "Junior web developer focused on frontend development with TypeScript, React and Next.js. I have built and run my own projects, from the database to the interface, and I am most interested in the architecture and the decisions behind it. I use AI daily, make the decisions myself and test that what I build works. I am looking for a team with experienced developers where I can learn and take on more responsibility.",
   "education": {
     "name": "Web Developer",
     "school": "Roskilde Technical School",
@@ -30,9 +30,6 @@
         "React",
         "Next.js",
         "SvelteKit",
-        "TanStack Query",
-        "React Hook Form",
-        "Zustand",
         "HTML",
         "CSS",
         "Tailwind CSS",
@@ -41,22 +38,11 @@
     },
     {
       "label": "Backend and data",
-      "items": [
-        "Node.js",
-        "Express",
-        "Hono",
-        "Bun",
-        "REST APIs",
-        "OpenAPI",
-        "PostgreSQL",
-        "SQLite",
-        "Drizzle ORM",
-        "Zod"
-      ]
+      "items": ["Node.js", "Bun", "REST APIs", "Drizzle ORM", "SQLite", "Zod"]
     },
     {
       "label": "Tools",
-      "items": ["Docker", "Git", "Turborepo", "Biome"]
+      "items": ["Git"]
     }
   ],
   "languages": ["Danish", "English"],
@@ -65,7 +51,7 @@
       "name": "Sora",
       "meta": "TypeScript · Hono · SvelteKit · PostgreSQL · Docker",
       "bullets": [
-        "Built a self-hosted anime app on my own, for my own use and closed to sign-ups, with a player, watchlist and release calendar. Split it into a versioned HTTP API, a web app and a scheduler, so the web app is just one of several clients.",
+        "Built a self-hosted app on my own and split it into a versioned HTTP API, a web app and a scheduler, so the web app is just one of several clients. It tracks anime with a watchlist and release calendar.",
         "Built a typed SDK so other tools can use the same API as the web app.",
         "Fixed my own design mistakes along the way, including a job that got stuck after a crash and a fallback that hid a slow service. Runs in production on my own server."
       ]
