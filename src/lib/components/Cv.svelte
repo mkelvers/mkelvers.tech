@@ -150,6 +150,19 @@
   </section>
 
   <section>
+    {@render printHeading(cv.labels.projects)}
+    <ul class="space-y-2">
+      {#each cv.projects as project (project.name)}
+        <li class="break-inside-avoid">
+          <p class="font-bold uppercase">{project.name}</p>
+          <p>{project.meta}</p>
+          {@render printBullets(project.bullets)}
+        </li>
+      {/each}
+    </ul>
+  </section>
+
+  <section>
     {@render printHeading(cv.labels.education)}
     <p class="font-bold uppercase">{cv.education.school}</p>
     <p class="flex justify-between italic">
@@ -176,18 +189,5 @@
       <span class="font-bold">{cv.labels.languages}:</span>
       {cv.languages.join(", ")}
     </p>
-  </section>
-
-  <section>
-    {@render printHeading(cv.labels.projects)}
-    <ul class="space-y-2">
-      {#each cv.projects as project (project.name)}
-        <li class="break-inside-avoid">
-          <p class="font-bold uppercase">{project.name}</p>
-          <p>{project.meta}</p>
-          {@render printBullets(project.bullets)}
-        </li>
-      {/each}
-    </ul>
   </section>
 </article>
