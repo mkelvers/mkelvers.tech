@@ -15,6 +15,9 @@ export default defineConfig({
         },
       },
       adapter: adapter(),
+      paths: {
+        origin: "https://mkelvers.tech",
+      },
       csp: {
         mode: "auto",
         directives: {
