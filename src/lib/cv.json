@@ -58,6 +58,16 @@
       ]
     },
     {
+      "name": "Swan",
+      "href": "https://github.com/mkelvers/swan",
+      "meta": "C, Metal, Tree-sitter",
+      "bullets": [
+        "A fast code editor for macOS that I made for myself. I decided what it should be, and AI agents wrote the code.",
+        "It draws its own text with Metal. Syntax colours and language servers are added on top, and typing never waits for them.",
+        "It has its own debug tool that runs the editor without showing it, so agents can check their own work."
+      ]
+    },
+    {
       "name": "HiFi Horizon",
       "href": "https://github.com/mkelvers/hifi-horizon",
       "meta": "React, TypeScript, Express, PostgreSQL",
