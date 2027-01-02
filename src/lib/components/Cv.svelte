@@ -110,7 +110,7 @@
     </ul>
   </section>
 
-  <section>
+  <section class="break-inside-avoid">
     {@render printHeading(cv.labels.education)}
     <p class="font-bold uppercase">{cv.education.school}</p>
     <p class="flex justify-between italic">
@@ -121,21 +121,23 @@
     {@render printBullets(cv.education.bullets)}
   </section>
 
-  <section>
-    {@render printHeading(cv.labels.skills)}
-    {#each cv.skills as group (group.label)}
-      <p>
-        <span class="font-bold">{group.label}:</span>
-        {group.items.join(", ")}
-      </p>
-    {/each}
-  </section>
+  <div class="break-inside-avoid">
+    <section>
+      {@render printHeading(cv.labels.skills)}
+      {#each cv.skills as group (group.label)}
+        <p>
+          <span class="font-bold">{group.label}:</span>
+          {group.items.join(", ")}
+        </p>
+      {/each}
+    </section>
 
-  <section>
-    {@render printHeading(cv.labels.additional)}
-    <p>
-      <span class="font-bold">{cv.labels.languages}:</span>
-      {cv.languages.join(", ")}
-    </p>
-  </section>
+    <section>
+      {@render printHeading(cv.labels.additional)}
+      <p>
+        <span class="font-bold">{cv.labels.languages}:</span>
+        {cv.languages.join(", ")}
+      </p>
+    </section>
+  </div>
 </article>
