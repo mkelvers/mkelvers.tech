@@ -75,45 +75,17 @@
   <meta name="robots" content="noindex" />
 </svelte:head>
 
-<div class="my-auto" role={page.status >= 500 ? "alert" : undefined}>
-  <p class="text-sm font-medium tracking-tight text-black/60">{page.status}</p>
+<div class="flex flex-col gap-[1.5em]" role={page.status >= 500 ? "alert" : undefined}>
+  <h1 class="font-semibold">{error.title}</h1>
 
-  <h1 class="mt-2 text-3xl font-semibold tracking-tight">
-    {error.title}
-  </h1>
+  <p>{error.message} {detail}</p>
 
-  <p class="mt-4 text-xl leading-snug tracking-tight text-black/60">
-    {error.message}
-  </p>
-
-  {#if detail}
-    <p class="mt-2 text-sm text-black/60">{detail}</p>
-  {/if}
-
-  <div class="mt-8 flex flex-wrap gap-3">
+  <p>
     {#if retryable}
-      <button
-        type="button"
-        onclick={() => refreshAll()}
-        class="
-          cursor-pointer rounded-full bg-black px-6 py-2.5 text-sm font-medium
-          text-white transition-colors duration-500 hover:bg-black/90
-          motion-reduce:transition-none
-        "
-      >
-        Try again
-      </button>
+      <button type="button" onclick={() => refreshAll()}>Try again</button> or go
+    {:else}
+      Go
     {/if}
-
-    <a
-      href="/"
-      class="
-        inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-colors
-        duration-500 motion-reduce:transition-none
-        {retryable ? 'text-black hover:bg-black/10' : 'bg-black text-white hover:bg-black/90'}
-      "
-    >
-      Back to home
-    </a>
-  </div>
+    back to the <a href="/">front page</a>.
+  </p>
 </div>
