@@ -6,7 +6,7 @@
 
 <Seo
   title={`CV · ${profile.username}`}
-  description="CV for Mikkel Nothlev Elvers, a junior web developer based in Holbæk, Denmark, who builds whole products, from the database to the interface."
+  description="CV for Mikkel Nothlev Elvers, a web developer based in Holbæk, Denmark, who builds whole products, from the database to the interface."
   type="profile"
 />
 

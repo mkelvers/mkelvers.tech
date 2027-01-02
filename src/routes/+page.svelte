@@ -10,7 +10,7 @@
 
 <Seo
   title={profile.username}
-  description="Mikkel Elvers is a junior frontend and full-stack developer based in Holbæk, Denmark. Builds whole products, from the database to the interface."
+  description="Mikkel Elvers is a frontend and full-stack developer based in Holbæk, Denmark. Builds whole products, from the database to the interface."
   type="profile"
 />
 
