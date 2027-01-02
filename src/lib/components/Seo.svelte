@@ -25,7 +25,10 @@
   <meta property="og:image" content={page.url.origin + "/og.png"} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Rimuru, a small blue slime, next to the name mkelvers" />
+  <meta
+    property="og:image:alt"
+    content="I'm Mikkel Elvers, a web developer from Holbæk in Denmark, and I'm looking for my first job."
+  />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
