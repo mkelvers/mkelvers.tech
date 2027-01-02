@@ -21,26 +21,24 @@ html {
   background-color: #dadada;
 }
 
-.home {
-  font-weight: 450;
-}
+@media screen {
+  a,
+  button {
+    cursor: pointer;
+    text-decoration: underline 1px;
+    text-underline-offset: 0.2em;
+  }
 
-.home h1 {
-  text-wrap: wrap;
-}
+  a:hover,
+  button:hover {
+    text-decoration-thickness: 2px;
+  }
 
-.home :any-link {
-  text-decoration: underline 1px;
-  text-underline-offset: 0.2em;
-}
-
-.home :any-link:hover {
-  text-decoration-thickness: 2px;
-}
-
-.home :any-link:focus-visible {
-  outline: none;
-  text-decoration-thickness: 3px;
+  a:focus-visible,
+  button:focus-visible {
+    outline: none;
+    text-decoration-thickness: 3px;
+  }
 }
 
 ::view-transition-old(root),
@@ -53,20 +51,9 @@ p {
   text-wrap: pretty;
 }
 
-h1,
-h2,
-h3 {
-  text-wrap: balance;
-}
-
 a,
 button {
   -webkit-tap-highlight-color: transparent;
-}
-
-:focus-visible {
-  outline: 2px solid var(--color-black);
-  outline-offset: 2px;
 }
 
 @page {

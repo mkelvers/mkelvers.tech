@@ -25,9 +25,7 @@
   />
 {/snippet}
 
-<div
-  class="home flex flex-col gap-[1.5em] text-lg/normal tracking-[-0.01em] sm:py-20 sm:text-xl/normal"
->
+<div class="flex flex-col gap-[1.5em]">
   <h1>
     I'm {profile.name}, a web developer from Holbæk in Denmark, and I'm looking for my first job.
   </h1>

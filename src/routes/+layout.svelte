@@ -34,7 +34,7 @@
   class="
     sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50
     focus:rounded-full focus:bg-black focus:px-4 focus:py-2 focus:text-sm
-    focus:text-white print:hidden
+    focus:text-white focus:no-underline! print:hidden
   "
 >
   Skip to content
@@ -45,9 +45,10 @@
   tabindex="-1"
   aria-busy={navigating.to !== null}
   class="
-    mx-auto flex min-h-screen w-full flex-col px-6 py-12 outline-none
+    mx-auto flex min-h-screen w-full max-w-3xl flex-col px-6 py-12 text-lg/normal
+    font-[450] tracking-[-0.01em] outline-none sm:py-32 sm:text-xl/normal
     print:min-h-0 print:max-w-none print:px-13 print:pt-10.5 print:pb-0
-    {page.route.id === '/' ? 'max-w-3xl' : 'max-w-2xl'}
+    print:font-normal print:tracking-normal
   "
 >
   {@render children()}
