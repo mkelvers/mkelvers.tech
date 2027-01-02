@@ -73,15 +73,6 @@
         "Added search with Fuse.js, data fetching with React Query and a swipe-based archive.",
         "Saves the theme, chosen categories and archive between sessions."
       ]
-    },
-    {
-      "name": "Escape Room",
-      "meta": "React · Vite · Bun · SQLite",
-      "bullets": [
-        "Team project in a group of four: a browser game where players fix a \"compromised\" bank website in five minutes by solving 10 short CSS puzzles, each revealing part of a lock code.",
-        "Frontend in React with Vite, GSAP animation, background music and a countdown timer.",
-        "Leaderboard server on Bun and Express with SQLite, with Zod-validated names, a banned-word filter and rate limiting."
-      ]
     }
   ]
 }
