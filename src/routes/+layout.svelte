@@ -1,7 +1,7 @@
 <script lang="ts">
   import "./layout.css";
   import { onNavigate } from "$app/navigation";
-  import { navigating } from "$app/state";
+  import { navigating, page } from "$app/state";
   import type { LayoutProps } from "./$types";
 
   let { children }: LayoutProps = $props();
@@ -44,8 +44,9 @@
   tabindex="-1"
   aria-busy={navigating.to !== null}
   class="
-    mx-auto flex min-h-screen w-full max-w-2xl flex-col px-6 py-12 outline-none
+    mx-auto flex min-h-screen w-full flex-col px-6 py-12 outline-none
     print:min-h-0 print:max-w-none print:px-13 print:pt-10.5 print:pb-0
+    {page.route.id === '/' ? 'max-w-3xl' : 'max-w-2xl'}
   "
 >
   {@render children()}
