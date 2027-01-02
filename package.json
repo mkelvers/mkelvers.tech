@@ -33,6 +33,7 @@
     "#lib/*": "./src/lib/*"
   },
   "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.2",
     "@fontsource/open-runde": "^5.3.0"
   }
 }
