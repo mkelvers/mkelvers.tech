@@ -13,27 +13,7 @@
     text: "linkedin.com/in/mikkelnothlev",
     href: profile.linkedin,
   };
-
-  const links = [
-    {
-      label: "Email",
-      href: `mailto:${profile.email}`,
-    },
-    github,
-    linkedin,
-  ];
 </script>
-
-{#snippet label(text: string)}
-  <h2
-    class="
-      mb-3 text-sm leading-relaxed text-black/60
-      lg:absolute lg:top-px lg:right-full lg:mr-10 lg:mb-0 lg:w-36 lg:text-right
-    "
-  >
-    {text}
-  </h2>
-{/snippet}
 
 {#snippet printHeading(text: string)}
   <h2
@@ -54,82 +34,50 @@
   </ul>
 {/snippet}
 
-<article class="mt-16 leading-relaxed text-black/70 print:hidden">
-  <header>
-    <h1 class="text-xl font-medium tracking-tight text-black">{profile.fullName}</h1>
-    <p class="mt-1 text-black/60">{cv.role} · {cv.location}</p>
-    <p class="mt-5">{cv.profile}</p>
+<article class="flex flex-col gap-[1.5em] print:hidden [&_h1,&_h2]:font-semibold">
+  <h1>{profile.fullName}</h1>
 
-    <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-      {#each links as item (item.href)}
-        <li>
-          <a
-            href={item.href}
-            class="
-              text-black underline decoration-black/30 underline-offset-4
-              transition-colors duration-300 hover:decoration-black
-            "
-          >
-            {item.label}
-          </a>
-        </li>
-      {/each}
-      <li>
-        <button
-          type="button"
-          onclick={() => window.print()}
-          class="
-            cursor-pointer text-black underline decoration-black/30 underline-offset-4
-            transition-colors duration-300 hover:decoration-black
-          "
-        >
-          Save as PDF
-        </button>
-      </li>
-    </ul>
-  </header>
+  <p>{cv.role} from {cv.location}</p>
 
-  <section class="relative mt-16">
-    {@render label(cv.labels.projects)}
-    <ul class="space-y-8">
-      {#each cv.projects as project (project.name)}
-        <li>
-          <h3 class="font-medium text-black">{project.name}</h3>
-          <p class="text-sm text-black/60">{project.meta}</p>
-          <p class="mt-2">{project.bullets.join(" ")}</p>
-        </li>
-      {/each}
-    </ul>
-  </section>
+  <p>{cv.profile}</p>
 
-  <section class="relative mt-14">
-    {@render label(cv.labels.education)}
-    <h3 class="font-medium text-black">
-      {cv.education.name}, {cv.education.school}
-    </h3>
-    <p class="text-sm text-black/60">{cv.education.period}</p>
-    <p class="mt-2">
-      {cv.education.grade}
-      {cv.education.bullets.join(" ")}
-    </p>
-  </section>
+  <p>
+    You can go to my <a href="/">front page</a>, send me an
+    <a href="mailto:{profile.email}">email</a>, find me on <a href={github.href}>GitHub</a> and
+    <a href={linkedin.href}>LinkedIn</a>, or
+    <button type="button" onclick={() => window.print()}>save this as a PDF</button>.
+  </p>
 
-  <section class="relative mt-14">
-    {@render label(cv.labels.skills)}
-    <dl class="space-y-3">
-      {#each cv.skills as group (group.label)}
-        <div>
-          <dt class="text-black">{group.label}</dt>
-          <dd>{group.items.join(", ")}</dd>
-        </div>
-      {/each}
-    </dl>
-  </section>
+  <h2 class="mt-[1.5em]">{cv.labels.projects}</h2>
 
-  <section class="relative mt-14">
-    {@render label(cv.labels.languages)}
-    <p>{cv.languages.join(", ")}</p>
-  </section>
+  {#each cv.projects as project (project.name)}
+    <div>
+      <h3><a href={project.href}>{project.name}</a></h3>
+      <p class="text-black/60">{project.meta}</p>
+      <p>{project.bullets.join(" ")}</p>
+    </div>
+  {/each}
+
+  <h2 class="mt-[1.5em]">{cv.labels.education}</h2>
+
+  <div>
+    <h3>{cv.education.name}, {cv.education.school}</h3>
+    <p class="text-black/60">{cv.education.period}</p>
+    <p>{cv.education.grade} {cv.education.bullets.join(" ")}</p>
+  </div>
+
+  <h2 class="mt-[1.5em]">{cv.labels.skills}</h2>
+
+  {#each cv.skills as group (group.label)}
+    <div>
+      <h3>{group.label}</h3>
+      <p class="text-black/60">{group.items.join(", ")}</p>
+    </div>
+  {/each}
+
+  <h2 class="mt-[1.5em]">{cv.labels.languages}</h2>
+
+  <p>{cv.languages.join(", ")}</p>
 </article>
 
 <article class="hidden font-cv text-xs leading-normal text-gray-900 print:block">
