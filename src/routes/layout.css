@@ -4,12 +4,12 @@
 @theme {
   --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
   --font-cv: Georgia, "Times New Roman", serif;
-  --color-black: light-dark(#000, #ededed);
-  --color-white: light-dark(#f6f6f6, #070707);
+  --color-black: #000;
+  --color-white: #fff;
 }
 
 html {
-  color-scheme: light dark;
+  color-scheme: light;
   scrollbar-gutter: stable;
   background: var(--color-white);
   color: var(--color-black);
@@ -18,13 +18,7 @@ html {
 }
 
 ::selection {
-  background-color: light-dark(#dadada, #222222);
-}
-
-/* The home page and its pictures are made for white, also in dark mode. */
-html:has(.home) {
-  --color-white: #fff;
-  color-scheme: light;
+  background-color: #dadada;
 }
 
 .home {
@@ -78,16 +72,6 @@ button {
 @page {
   size: A4;
   margin: 0;
-}
-
-@media print {
-  html {
-    color-scheme: light;
-  }
-
-  :root {
-    --color-white: #fff;
-  }
 }
 
 main[aria-busy="true"]::before {
