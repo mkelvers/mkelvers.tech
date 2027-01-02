@@ -1,6 +1,5 @@
 export const profile = {
   name: "Mikkel Elvers",
-  firstName: "Mikkel",
   username: "mkelvers",
   fullName: "Mikkel Nothlev Elvers",
   email: "mikkelelvers@outlook.com",

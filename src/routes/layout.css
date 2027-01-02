@@ -73,42 +73,6 @@ button {
   -webkit-tap-highlight-color: transparent;
 }
 
-.watching-say {
-  background: color-mix(in oklab, var(--color-black) 7%, var(--color-white));
-  transform-origin: 0% calc(100% - 20px);
-  transition:
-    opacity 150ms var(--ease-out),
-    scale 150ms var(--ease-out);
-
-  @starting-style {
-    opacity: 0;
-    scale: 0.96;
-  }
-}
-
-.watching-say::after {
-  content: "";
-  position: absolute;
-  right: 100%;
-  bottom: 0.875rem;
-  width: 0.75rem;
-  height: 0.75rem;
-  border-radius: var(--radius-sm);
-  background: color-mix(in oklab, var(--color-black) 7%, var(--color-white));
-  translate: 66.6667% 0;
-  rotate: 45deg;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .watching-say {
-    transition: opacity 150ms ease;
-
-    @starting-style {
-      scale: 1;
-    }
-  }
-}
-
 :focus-visible {
   outline: 2px solid var(--color-black);
   outline-offset: 2px;
