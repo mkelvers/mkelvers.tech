@@ -26,6 +26,12 @@
   <link rel="icon" type="image/png" href="/mascot/idle.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  {#if page.route.id === "/"}
+    <meta name="theme-color" content="#ffffff" />
+  {:else}
+    <meta name="theme-color" content="#f6f6f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#070707" media="(prefers-color-scheme: dark)" />
+  {/if}
 </svelte:head>
 
 <a
