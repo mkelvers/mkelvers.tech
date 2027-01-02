@@ -23,6 +23,29 @@ html {
   background-color: light-dark(#dadada, #222222);
 }
 
+.home {
+  font-family: "Schibsted Grotesk Variable", var(--font-sans);
+  font-weight: 450;
+}
+
+.home h1 {
+  text-wrap: wrap;
+}
+
+.home :any-link {
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.home :any-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.home :any-link:focus-visible {
+  outline: none;
+  text-decoration-thickness: 3px;
+}
+
 ::view-transition-old(root),
 ::view-transition-new(root) {
   animation-duration: 180ms;
