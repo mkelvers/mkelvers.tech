@@ -1,5 +1,4 @@
 <script lang="ts">
-  import "@fontsource-variable/schibsted-grotesk/wght.css";
   import hifiHorizon from "#lib/assets/projects/hifi-horizon.webp";
   import newsify from "#lib/assets/projects/newsify.webp";
   import sora from "#lib/assets/projects/sora.webp";

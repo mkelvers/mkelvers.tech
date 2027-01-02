@@ -1,10 +1,8 @@
 @import "tailwindcss";
-@import "@fontsource/open-runde/latin-400.css";
-@import "@fontsource/open-runde/latin-500.css";
-@import "@fontsource/open-runde/latin-600.css";
+@import "@fontsource-variable/schibsted-grotesk/wght.css";
 
 @theme {
-  --font-sans: "Open Runde", system-ui, sans-serif;
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
   --font-cv: Georgia, "Times New Roman", serif;
   --color-black: light-dark(#000, #ededed);
   --color-white: light-dark(#f6f6f6, #070707);
@@ -30,7 +28,6 @@ html:has(.home) {
 }
 
 .home {
-  font-family: "Schibsted Grotesk Variable", var(--font-sans);
   font-weight: 450;
 }
 
