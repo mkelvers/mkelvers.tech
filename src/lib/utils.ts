@@ -7,21 +7,3 @@ export const profile = {
   github: "https://github.com/mkelvers",
   linkedin: "https://www.linkedin.com/in/mikkelnothlev/",
 } as const;
-
-export const frames = [
-  "idle",
-  "squash",
-  "jump",
-  "land",
-  "lean-left",
-  "lean-right",
-  "look-left",
-  "look-right",
-  "look-up-open",
-  "sleep",
-  "happy",
-  "talk",
-  "talk-blink",
-] as const;
-
-export type Frame = (typeof frames)[number];
